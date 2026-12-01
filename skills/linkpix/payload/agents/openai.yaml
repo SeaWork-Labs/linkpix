@@ -1,0 +1,4 @@
+interface:
+  display_name: "青虎 LinkPix · AI 短视频全能创作"
+  short_description: "一站式 AI 视频生成、商品图套图、爆款视频复刻、视频翻译配音、分镜与跨平台电商社媒数据查询"
+  default_prompt: "Use $linkpix to create AI short videos, product images, viral video clones, video translations, storyboards, or query cross-platform social/e-commerce data."

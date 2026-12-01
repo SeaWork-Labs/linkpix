@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "name": "linkpix",
+  "version": "0.2.0",
+  "entry": "SKILL.md",
+  "display_name": "LinkPix",
+  "homepage": "https://www.iqinghu.com",
+  "icon": "https://static-001.iqinghu.com/front_template_file/icon/linkpix-icon-512.png",
+  "changelog": "全面升级为青虎 LinkPix 全能短视频、图片与社媒数据创作旗舰：主文档瘦身并按三层渐进式披露拆分为 7 份参考文档；新增无密钥双轨规划交付、去聊天明文密钥安全护栏与跨宿主通用交付格式；完整保留 @iqinghu/qhkit 全量生图、生视频、爆款复刻、译配、工作流与电商数据能力。",
+  "verification": {
+    "command": "qhkit config show",
+    "billable": false
+  },
+  "localized": {
+    "zh": {
+      "display_name": "AI短视频全能创作｜AI视频生成、商品图生成、带货视频、爆款视频复刻、视频翻译配音 · 青虎 LinkPix",
+      "title": "AI短视频全能创作 · 青虎 LinkPix：视频生成、商品图、爆款复刻、译配与电商数据",
+      "summary": "青虎 LinkPix 官方全能创作旗舰：一站式完成 AI 视频生成、短视频全能创作、商品图与详情长图、带货视频、爆款视频复刻、分镜脚本、视频翻译配音、去字幕超分，以及跨平台电商选品与社媒数据分析。",
+      "description": "青虎 LinkPix 官方全能创作旗舰入口：一站式完成 AI视频生成、短视频全能创作、商品图生成、电商带货视频、爆款视频复刻、视频分镜脚本、视频翻译配音与去字幕、4K超清修复、海报详情长图、POD印花及AI工作流应用。实时接入 Seedance 2.5/2.5 Flash/2.0、阿里 Wanx 3.0、MiniMax H3、可灵 3.0 Omni、GPT Image 2.6、Seedream 5.0 等主流模型。完整兼容原 LinkPix 电商选品、上货、商品主图+轮播图制作、商品详情图制作、带货视频制作及抖音、TikTok、小红书、B站、视频号、亚马逊、Shopee、Ozon、1688 社媒与电商数据查询分析。",
+      "tags": [
+        "短视频全能创作",
+        "全能创作",
+        "AI视频生成",
+        "短视频",
+        "视频",
+        "商品图生成",
+        "电商带货视频",
+        "带货视频",
+        "爆款视频复刻",
+        "视频翻译",
+        "视频配音",
+        "分镜脚本",
+        "AI生图",
+        "电商详情图",
+        "电商选品",
+        "社媒数据",
+        "LinkPix",
+        "青虎AI"
+      ]
+    },
+    "en": {
+      "display_name": "Qinghu LinkPix — All-in-One AI Short Video, Image & E-Commerce Studio",
+      "title": "Qinghu LinkPix: AI Video Generation, Product Photos, Viral Cloning, Dubbing & Social Data",
+      "summary": "Create AI short videos with native audio, e-commerce product photo sets, viral video clones, multilingual video dubbing/subtitles, storyboards, and cross-platform social/e-commerce analytics in one unified workflow.",
+      "description": "Qinghu LinkPix is an all-in-one AI short video, image, and social/e-commerce analytics suite powered by @iqinghu/qhkit. Generate multi-reference AI videos with native audio (Seedance 2.5, Wanx 3.0, MiniMax H3, Kling 3.0 Omni, Viduq3-turbo), translate and dub videos with lip-sync, remove subtitles/watermarks, upscale to 4K, produce product main/carousel/detail-page image sets, batch edit or translate images, run POD and TVC workflows, and query cross-platform e-commerce and social trend data across Douyin, TikTok, Xiaohongshu, Amazon, Shopee, Ozon, and 1688.",
+      "tags": [
+        "AI video generator",
+        "short video creation",
+        "all-in-one creative studio",
+        "AI image generator",
+        "e-commerce product photo",
+        "viral video cloning",
+        "video translation and dubbing",
+        "storyboard",
+        "social media data",
+        "e-commerce analytics",
+        "LinkPix"
+      ]
+    }
+  }
+}
